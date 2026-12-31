@@ -1,0 +1,22 @@
+{
+  "name": "mini-mail-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "config": "node -e \"console.log(JSON.stringify({mcpServers:{mini_mail:{command:process.execPath,args:[require('node:path').resolve('dist/index.js')]}}},null,2))\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "@types/node": "^22.0.0"
+  }
+}
